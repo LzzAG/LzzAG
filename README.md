@@ -1,24 +1,60 @@
-# Full Stack Developer | Cyber Security Student
+## Desenvolvedor Full Stack | Suporte e Infraestrutura de TI
 
-Olá, sou **Lorenzo Garcia** — um desenvolvedor Full Stack focado em construir soluções eficientes e seguras para infraestrutura educacional e corporativa. Atualmente, atuo na modernização de processos através de software e no fortalecimento da segurança digital no setor público.
+Desenvolvo e mantenho os sistemas que a rede municipal de educação de Torres/RS usa pra funcionar, e cuido da infraestrutura que roda embaixo deles. Estou na Secretaria Municipal de Educação desde abril de 2025.
 
-Me especializo no desenvolvimento de aplicações utilizando **Python (Django)** e **React (TypeScript)**. Trabalho ativamente com a implementação de bancos de dados **PostgreSQL** e orquestração de ambientes com **Docker**, focando sempre em escrever código limpo e manter a integridade dos sistemas.
-
-Minha stack principal envolve **Python** e **TypeScript**, com foco constante em segurança da informação e automação de processos. Desenvolvo ferramentas práticas que garantem a disponibilidade de serviços críticos e a proteção de dados.
-
-Sou o criador do **BiblioTech** — uma plataforma de gestão de bibliotecas para escolas municipais, e do **USB Sentinel**, um software de segurança focado em controle de endpoints e bloqueio de dispositivos não autorizados. Também desenvolvi o **EduSignal**, um dashboard para acompanhamento em tempo real da conectividade de unidades escolares.
-
-Meu foco é o design de sistemas funcionais, ergonomia de software e otimização de infraestrutura. Meu objetivo é evoluir continuamente na construção de sistemas que escalam e resolvem problemas técnicos reais com precisão.
-
-Você pode encontrar mais sobre meu trabalho e projetos em [lorenzogarcia.com.br](https://lorenzogarcia.com.br).
+Python/Django no backend, React com TypeScript no frontend, PostgreSQL e Docker na infra. Em paralelo curso Sistemas de Informação e Segurança Cibernética, o que acabou puxando o trabalho pro lado de hardening, controle de acesso e automação. Fora da prefeitura, atendo cliente particular no mesmo formato.
 
 ---
 
-### Tech Stack & Tools
+### Projetos em produção
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+**Sintonia** (código fechado)
+Prontuário eletrônico para musicoterapia. Cobre o atendimento inteiro de um consultório que atende crianças, boa parte no espectro autista: anamnese, plano terapêutico, avaliação por escalas da área (MEL, Bruscia), indicadores de progresso por sessão e relatório em PDF. Dado clínico de criança, então RLS ativo em todas as tabelas e trilha de auditoria em cada registro.
+
+**[EduSignal](https://github.com/LzzAG/EducationSignal)**
+Monitoramento de conectividade da rede municipal. Acompanha em tempo real o link das 18 escolas. Antes, a secretaria só descobria que uma escola estava fora quando alguém ligava reclamando.
+
+**[BiblioTech](https://github.com/LzzAG/BiblioTech)**
+Gestão de biblioteca escolar, rodando na E.M.F. Alcino Pedro Rodrigues: 2.000 livros, 543 alunos, acervo todo importado do papel.
+
+---
+
+### Suporte e infraestrutura
+
+Atendimento ao parque de máquinas das escolas da rede: instalação e configuração de computadores e impressoras, cabeamento, troca e configuração de switches e roteadores.
+
+Também atendo os sistemas que a secretaria e as escolas usam no dia a dia, próprios e de terceiros: suporte ao usuário, resolução de problema de operação, ajuste de cadastro e permissão, e acompanhamento do chamado com o fornecedor quando a causa está do lado dele.
+
+A parte que talvez diferencie: o painel que monitora a conectividade dessa rede fui eu que escrevi. Quando você atende os chamados e também mantém o sistema, para de tratar chamado repetido como chamado e começa a tratar como bug.
+
+---
+
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
+  <img src="https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white" alt="Gunicorn">
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT">
+</p>
+
+---
+
+### Formação
+
+**Sistemas de Informação**, Uniasselvi. Conclusão em 2027.
+**Segurança Cibernética**, Gran. Conclusão em 2027.
+
+---
+
+Aberto a oportunidades em desenvolvimento, suporte e infraestrutura.
+[lorenzogarcia.com.br](https://lorenzogarcia.com.br) · [LinkedIn](https://www.linkedin.com/in/lorenzoalvesgarcia/) · lorenzoalvesgarcia1@gmail.com
